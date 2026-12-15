@@ -1,5 +1,7 @@
 # End-to-end-Medical-Chatbot-using-Llama2
 
+> Archived learning project. The source PDF is not included: create a `Data/` folder with your own PDF(s) before running `store_index.py`.
+
 # How to run?
 ### STEPS:
 
